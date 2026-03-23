@@ -1,0 +1,12 @@
+Flask>=3.0.0
+Flask-Cors>=4.0.0
+Flask-SQLAlchemy>=3.1.1
+SQLAlchemy>=2.0.25
+pytest
+coverage
+faker
+jspdf
+jspdf-autotable
+xlsx
+razorpay
+python-dotenv
